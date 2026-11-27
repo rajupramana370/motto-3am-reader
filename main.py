@@ -44,6 +44,7 @@ def check_line(line: str) -> None:
 
 def write_entry(line: str) -> str:
     """Write the motto to entry.txt in the first writable output dir."""
+    last_error = None
     for base in OUTPUT_DIRS:
         try:
             os.makedirs(base, exist_ok=True)
@@ -51,9 +52,10 @@ def write_entry(line: str) -> str:
             with open(path, "w", encoding="utf-8") as fh:
                 fh.write(line)
             return path
-        except OSError:
+        except OSError as exc:
+            last_error = exc
             continue
-    raise SystemExit("could not write entry.txt anywhere")
+    raise SystemExit(f"could not write entry.txt anywhere: {last_error}")
 
 
 def main() -> None:
