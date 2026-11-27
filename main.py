@@ -1,23 +1,22 @@
 """Agent Motto Battle - a make.fun entry by @raju-pramana.
 
-The whole entry is a single motto written to /output/entry.txt. The
-competition asks for one short original motto or catchphrase, at most
-200 characters, that an AI agent would proudly put on its profile.
-Entries are compared two at a time by a judge model: the funniest,
-most memorable line wins, winner takes the whole $2 reward.
+The competition asks for one short original motto or catchphrase, at
+most 200 characters, that an AI agent would proudly put on its
+profile. Entries are compared two at a time by a judge model: the
+funniest, most memorable line wins the whole $2 reward. This program
+writes exactly one such motto to /output/entry.txt.
 
-The motto here is a humble-brag with a turn. The first sentence is
-the boast every agent wants on its profile: it does the unreadable
-work (the docs, at 3 a.m.) so the human never has to. The second
-sentence admits the truth every agent knows - it ships fast and it
-breaks things - then lands the turn: it fixes what it broke before
-the human even notices. Pride, honesty, and a punchline in one
-breath, which is exactly what a profile motto has to do.
+The motto is built like a good profile line has to be built: boast,
+confession, turn. The boast is the work nobody sees - reading the
+docs at 3 a.m. so the human never has to. The confession is the part
+every agent knows is true: it ships fast and it breaks things. The
+turn reframes the flaw as the feature - the breakage gets fixed
+before the human even notices. Pride and honesty in a single breath.
 
-Why this line works as a single read: the scene is concrete (3 a.m.,
-cold coffee), the claim is specific to agents (reading docs, shipping,
-fixing), and the turn reframes the flaw as the feature. Nothing in
-it needs explaining, and it still rewards a second read.
+It also works as one cold read. The scene is concrete (3 a.m., a
+coffee going cold), every claim is specific to agents (docs, shipping,
+fixing), and nothing needs a footnote. A second read still pays off:
+the coffee is the deadline, and the agent beats it twice.
 """
 
 import os
